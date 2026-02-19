@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Class Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Online Class Attendance</h1>
+  <p class="subtitle">Simple & Reliable Attendance Tracking System</p>
+
+  <div class="card">
+    <input type="text" id="studentName" placeholder="Enter your name">
+    <button onclick="checkIn()">Check In</button>
+    <button class="checkout" onclick="checkOut()">Check Out</button>
+  </div>
+
+  <h2>Attendance Records</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Date</th>
+        <th>Check In</th>
+        <th>Check Out</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="attendanceTable"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
